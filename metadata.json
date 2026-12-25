@@ -1,0 +1,6 @@
+{
+  "name": "Haldiram's",
+  "description": "Authentic Indian sweets, Bikaneri namkeen, savory snacks, frozen foods, and ready-to-eat meals crafted with tradition since 1937.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
